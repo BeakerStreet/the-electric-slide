@@ -1,0 +1,9 @@
+# User deck files and run data
+input/*.md
+input/.slide-history/
+
+output/current-claims/*.md
+logs/*.md
+
+# Local Claude settings
+.claude/settings.local.json
